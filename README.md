@@ -6,7 +6,7 @@ I'm a Systems Engineering student, with experience in backends, APIs, DevOps and
 ![My Skills](https://skillicons.dev/icons?i=rust,java,spring,idea,gradle,maven,hibernate,jenkins,py,pycharm,sklearn,ubuntu,linux,mysql,sqlite,postgres,mongodb,flutter,dart,firebase,cypress,ts,js,css,html,nodejs,npm,pnpm,express,vitest,gherkin,postman,docker,kubernetes,gcp,aws,dynamodb,elasticsearch,terraform,git,githubactions,obsidian,bash,latex,md,neovim,vim,regex)
 
 ## 📫 Connect With Me
-- [LinkedIn](www.linkedin.com/in/andrés-felipe-mendoza-henao-a20103332)
+- [LinkedIn](https://www.linkedin.com/in/andrés-felipe-mendoza-henao-a20103332)
 
 ## 🎓 I'm learning at this moment...
 - 🌱 I’m currently learning Computer Graphics Programming, using C++, and also planning to learn the <img src="https://cdn.simpleicons.org/vulkan/AC162C" height="80" alt="Vulkan" align="middle"/> API
