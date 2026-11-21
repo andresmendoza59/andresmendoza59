@@ -3,7 +3,7 @@
 I'm a Systems Engineering student, with experience in backends, APIs, DevOps and a little bit of embedded programming.
 
 ## 🛠️ Tech Stack
-![My Skills](https://skillicons.dev/icons?i=rust,java,spring,gradle,py,ubuntu,linux,mysql,sqlite,postgres,postman,docker,kubernetes,gcp,git,vim)
+![My Skills](https://skillicons.dev/icons?i=rust,java,spring,idea,gradle,maven,hibernate,jenkins,py,pycharm,sklearn,ubuntu,linux,mysql,sqlite,postgres,mongodb,flutter,dart,firebase,cypress,ts,js,css,html,nodejs,npm,pnpm,express,vitest,gherkin,postman,docker,kubernetes,gcp,aws,dynamodb,elasticsearch,terraform,git,githubactions,obsidian,bash,latex,md,neovim,vim,regex)
 
 ## 📫 Connect With Me
 - [LinkedIn](www.linkedin.com/in/andrés-felipe-mendoza-henao-a20103332)
